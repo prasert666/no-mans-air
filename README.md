@@ -6,6 +6,8 @@ A 27.5-second first-person horror short built with Three.js. Rain blurs your gas
 
 ## Play
 
+Github - https://prasert666.github.io/no-mans-air/ 
+
 Download the repo, open `index.html` in Chrome, and press **Run**. The camera moves automatically. Everything runs offline, including the synthesized sound.
 
 **Warning** — Flashing lights, camera shake, and sudden loud sounds. Start at low volume.
